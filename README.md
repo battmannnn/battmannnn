@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Gaurav Shinde 👋
 
-<!--
-**battmannnn/battmannnn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech - Artificial Intelligence & Data Science
+📍 Pune, India
 
-Here are some ideas to get you started:
+## About Me
+- AI / ML / GenAI Enthusiast
+- Interested in MLOps, LLMs and Backend Development
+- Currently learning MLOps and Production AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Python • Java • FastAPI • Scikit-Learn • TensorFlow • PyTorch
+LangChain • FAISS • Docker • Git • MLflow • DVC
+
+## Featured Projects
+- Youtube RAG Chatbot Assistant
+- Movie Recommendation System
+- MLflow Experiment Tracking
+- AI Metal Surface Defect Detection
+
+## Connect
+LinkedIn - https://www.linkedin.com/in/gaurav-shinde-7534aa28b/
+Email - gauravshinde2754@gmail.com
